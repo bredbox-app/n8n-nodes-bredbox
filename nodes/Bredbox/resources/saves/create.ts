@@ -71,6 +71,45 @@ export const saveCreateDescription: INodeProperties[] = [
 		},
 	},
 	{
+		displayName: 'Content Type',
+		name: 'content_type',
+		type: 'options',
+		default: 'text/html',
+		description: 'The media type of the document html was captured from, as document.contentType reports it. Allowed only with html; omitted means text/html.',
+		options: [
+			{ name: 'Text/html', value: 'text/html' },
+			{ name: 'Text/markdown', value: 'text/markdown' },
+			{ name: 'Text/plain', value: 'text/plain' },
+		],
+		displayOptions: {
+			show: showOnlyFor,
+		},
+		routing: {
+			send: {
+				type: 'body',
+				property: 'content_type',
+				value: '={{$value ? $value : undefined}}',
+			},
+		},
+	},
+	{
+		displayName: 'Charset',
+		name: 'charset',
+		type: 'string',
+		default: '',
+		description: 'The encoding the browser decoded the text document with, as document.characterSet reports it. Allowed only with a content_type of text/markdown or text/plain.',
+		displayOptions: {
+			show: showOnlyFor,
+		},
+		routing: {
+			send: {
+				type: 'body',
+				property: 'charset',
+				value: '={{$value ? $value : undefined}}',
+			},
+		},
+	},
+	{
 		displayName: 'Tags',
 		name: 'tags',
 		type: 'string',
