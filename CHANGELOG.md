@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.9](https://github.com/bredbox-app/n8n-nodes-bredbox/compare/n8n-nodes-bredbox-v1.0.8...n8n-nodes-bredbox-v1.0.9) (2026-12-28)
+
+
+### Bug Fixes
+
+* sync generated files ([8906085](https://github.com/bredbox-app/n8n-nodes-bredbox/commit/890608540af5fbb47fe03ecfd24ade0bb57d3672))
+* Sync with live API ([#29](https://github.com/bredbox-app/n8n-nodes-bredbox/issues/29)) ([8906085](https://github.com/bredbox-app/n8n-nodes-bredbox/commit/890608540af5fbb47fe03ecfd24ade0bb57d3672))
+
 ## [1.0.8](https://github.com/bredbox-app/n8n-nodes-bredbox/compare/n8n-nodes-bredbox-v1.0.7...n8n-nodes-bredbox-v1.0.8) (2026-11-23)
 
 
